@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "patches": [
+    {
+      "platform": "vita",
+      "item": "photokano-kiss",
+      "titleId": "PCSG00139",
+      "languages": 1,
+      "author": "miraspectum",
+      "version": "",
+      "fullText": false,
+      "baseIdExact": true,
+      "source": "https://github.com/miraspectum/PhotoKano-Kiss/tree/main/release/ru",
+      "download": "https://raw.githubusercontent.com/miraspectum/PhotoKano-Kiss/df0db391153155abc0e0b1cc1e6486f871df403f/release/ru/00_GMV.xdelta",
+      "sha256": "165caf1a03b04bc259d14a4ef8b29d86507401f0fe736582f7602b1cdf1178dd",
+      "file": "PhotoKano-RU-00_GMV.xdelta",
+      "download2": "https://raw.githubusercontent.com/miraspectum/PhotoKano-Kiss/df0db391153155abc0e0b1cc1e6486f871df403f/release/ru/eboot.xdelta",
+      "sha256_2": "2ba96b8b565d9f6a814d7ea80832dca94a6c8c2b0f057a59c6558fe3fa55a9bb",
+      "file2": "PhotoKano-RU-eboot.xdelta"
+    },
+    {
+      "platform": "vita",
+      "item": "photokano-kiss",
+      "titleId": "PCSG00139",
+      "languages": 2,
+      "author": "miraspectum",
+      "version": "",
+      "fullText": false,
+      "baseIdExact": true,
+      "source": "https://github.com/miraspectum/PhotoKano-Kiss/tree/main/release/en"
+    },
+    {
+      "platform": "vita",
+      "item": "photokano-kiss",
+      "titleId": "PCSG00139",
+      "languages": 16,
+      "author": "miraspectum",
+      "version": "",
+      "fullText": false,
+      "baseIdExact": true,
+      "source": "https://github.com/miraspectum/PhotoKano-Kiss/tree/main/release/de"
+    },
+    {
+      "platform": "vita",
+      "item": "nisekoi-yomeiri",
+      "titleId": "PCSG00397",
+      "languages": 2,
+      "author": "LevelHeadDeveloper",
+      "version": "1.0.0",
+      "fullText": true,
+      "baseIdExact": true,
+      "source": "https://github.com/LevelHeadDeveloper/YomeiriEnglishPatch/releases/tag/1.0.0",
+      "download": "https://github.com/LevelHeadDeveloper/YomeiriEnglishPatch/releases/download/1.0.0/Nisekoi-Yomeiri-English-Patch-xdelta-1.0.0.zip",
+      "sha256": "e58b2f201671d2e310c56e76238e9e82ce85907dcea8d7cb7f04c8fad32aedce",
+      "file": "Nisekoi-Yomeiri-English-Patch-xdelta-1.0.0.zip"
+    },
+    {
+      "platform": "vita",
+      "item": "phantasy-star-nova",
+      "titleId": "PCSG00351",
+      "languages": 2,
+      "author": "Arks-Layer",
+      "version": "1.05",
+      "fullText": false,
+      "baseIdExact": true,
+      "source": "https://arks-layer.com/nova.php"
+    },
+    {
+      "platform": "psp",
+      "item": "tales-of-the-world-radiant-mythology-3",
+      "titleId": "NPJH50353",
+      "languages": 2,
+      "author": "Azzulin",
+      "version": "en35",
+      "fullText": true,
+      "baseIdExact": true,
+      "source": "https://github.com/Azzulin/Tales-of-Radiant-Mythology-3-English-Translation/releases/tag/en35",
+      "download": "https://github.com/Azzulin/Tales-of-Radiant-Mythology-3-English-Translation/releases/download/en35/RM3-en35.xdelta",
+      "sha256": "a5a0916e89c8deb5df7669f13a68db8e3571a26c8c6338e7b29e03ed150383c8",
+      "file": "RM3-en35.xdelta"
+    },
+    {
+      "platform": "psp",
+      "item": "summon-night-3",
+      "titleId": "NPJH50380",
+      "languages": 2,
+      "author": "retro-trans",
+      "version": "0.1.88",
+      "fullText": false,
+      "baseIdExact": true,
+      "source": "https://github.com/retro-trans/Summon-Night-3/releases/tag/v0.1.88",
+      "download": "https://github.com/retro-trans/Summon-Night-3/releases/download/v0.1.88/SN3-English-v0.1.88.xdelta",
+      "sha256": "4587c4af305ddbf63b660073b3dc811199ce56e5694ac08c5b1aec920965b003",
+      "file": "SN3-English-v0.1.88.xdelta"
+    },
+    {
+      "platform": "ps1",
+      "item": "front-mission-alternative",
+      "titleId": "JP disc",
+      "languages": 2,
+      "author": "Front Mission TL",
+      "version": "1.0",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://romhackplaza.org/translations/front-mission-alternative-english-translation-playstation"
+    },
+    {
+      "platform": "homebrew",
+      "item": "inotia4-ios-vita",
+      "titleId": "Homebrew",
+      "languages": 160,
+      "author": "MetalSyntax",
+      "version": "ES / PT",
+      "fullText": false,
+      "baseIdExact": false,
+      "source": "https://github.com/MetalSyntax/Inotia4-iOS-vita/releases"
+    },
+    {
+      "platform": "ps1",
+      "item": "shadow-tower",
+      "titleId": "SLUS00863",
+      "languages": 32,
+      "author": "AlexEn64bits",
+      "version": "1.0.0",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://alexen64bits.com/traduccion-shadow-tower.html"
+    }
+  ]
+}
