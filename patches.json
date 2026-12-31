@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "patches": [
     {
       "platform": "vita",
@@ -126,6 +126,39 @@
       "fullText": true,
       "baseIdExact": false,
       "source": "https://alexen64bits.com/traduccion-shadow-tower.html"
+    },
+    {
+      "platform": "psp",
+      "item": "shin-megami-tensei-persona-3-portable",
+      "titleId": "ULUS10512",
+      "languages": 1,
+      "author": "Kotone Team",
+      "version": "beta v5",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://vk.com/kotone_team?w=wall-208069332_4958"
+    },
+    {
+      "platform": "psp",
+      "item": "silent-hill-origins",
+      "titleId": "PSP disc",
+      "languages": 1,
+      "author": "ConsolGames / Exclusive",
+      "version": "0.9",
+      "fullText": false,
+      "baseIdExact": false,
+      "source": "https://www.consolgames.ru/translations/Silent_Hill_Origins/"
+    },
+    {
+      "platform": "ps1",
+      "item": "silent-hill",
+      "titleId": "SLES01514",
+      "languages": 1,
+      "author": "HoRRoR / Dangaard",
+      "version": "1.1",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://consolgames.ru/translations/Silent_Hill/"
     }
   ]
 }
