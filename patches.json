@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "patches": [
     {
       "platform": "vita",
@@ -159,6 +159,259 @@
       "fullText": true,
       "baseIdExact": false,
       "source": "https://consolgames.ru/translations/Silent_Hill/"
+    },
+    {
+      "platform": "psp",
+      "item": "final-fantasy",
+      "titleId": "ULUS10251",
+      "languages": 1,
+      "author": "3xa228148",
+      "version": "",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://github.com/3xa228148/ff1-psp-rus"
+    },
+    {
+      "platform": "psp",
+      "item": "final-fantasy-ii",
+      "titleId": "ULUS10263",
+      "languages": 1,
+      "author": "3xa228148",
+      "version": "",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://github.com/3xa228148/ff2-psp-rus"
+    },
+    {
+      "platform": "psp",
+      "item": "final-fantasy-tactics-the-war-of-the-lions",
+      "titleId": "ULUS10297",
+      "languages": 1,
+      "author": "Piligrimus Team",
+      "version": "1.1",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://vk.com/topic-104872102_48440713"
+    },
+    {
+      "platform": "psp",
+      "item": "sonic-rivals",
+      "titleId": "ULUS10195",
+      "languages": 1,
+      "author": "lupus / HoRRoR / Stingray",
+      "version": "1.0",
+      "fullText": false,
+      "baseIdExact": false,
+      "source": "https://www.consolgames.ru/translations/Sonic_Rivals/"
+    },
+    {
+      "platform": "psp",
+      "item": "the-legend-of-heroes-trails-in-the-sky",
+      "titleId": "ULUS10540",
+      "languages": 1,
+      "author": "gothplay3r / ZoG Forum Team",
+      "version": "0.9",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://4pda.to/forum/index.php?showtopic=102610&st=220"
+    },
+    {
+      "platform": "ps1",
+      "item": "resident-evil-2",
+      "titleId": "SLUS00748",
+      "languages": 1,
+      "author": "cetygamer / bublik462",
+      "version": "2013",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://survival-horror.at.ua/forum/51-1482-1"
+    },
+    {
+      "platform": "psp",
+      "item": "shadow-tower",
+      "titleId": "SLUS00863",
+      "languages": 32,
+      "author": "AlexEn64bits (AI)",
+      "version": "1.0.0",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://alexen64bits.com/traduccion-shadow-tower.html"
+    },
+    {
+      "platform": "psp",
+      "item": "phantasy-star-portable-2-infinity",
+      "titleId": "NPJH50332",
+      "languages": 32,
+      "author": "AlexEn64bits (AI)",
+      "version": "1.0.1",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://alexen64bits.com/traduccion-phantasy-star-portable-2-infinity.html"
+    },
+    {
+      "platform": "psp",
+      "item": "fate-extra-ccc",
+      "titleId": "NPJH50505",
+      "languages": 32,
+      "author": "AlexEn64bits (AI)",
+      "version": "1.0.3",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://alexen64bits.com/traduccion-fate-extra-ccc.html"
+    },
+    {
+      "platform": "psp",
+      "item": "senritsu-no-sutoratasu",
+      "titleId": "NPJH50467",
+      "languages": 32,
+      "author": "AlexEn64bits (AI)",
+      "version": "1.0.0",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://alexen64bits.com/traduccion-senritsu-no-stratus.html"
+    },
+    {
+      "platform": "psp",
+      "item": "conception",
+      "titleId": "NPJH50583",
+      "languages": 32,
+      "author": "AlexEn64bits (AI)",
+      "version": "1.0.1",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://alexen64bits.com/traduccion-conception-ore-no-kodomo-o-unde-kure.html"
+    },
+    {
+      "platform": "ps1",
+      "item": "meremanoid",
+      "titleId": "SLPS01664",
+      "languages": 32,
+      "author": "AlexEn64bits (AI)",
+      "version": "1.0.0",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://alexen64bits.com/traduccion-meremanoid.html"
+    },
+    {
+      "platform": "ps1",
+      "item": "echo-night-2-nemuri-no-shihaisha",
+      "titleId": "SLPS02167",
+      "languages": 32,
+      "author": "AlexEn64bits (AI)",
+      "version": "1.0.0",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://alexen64bits.com/traduccion-echo-night-2.html"
+    },
+    {
+      "platform": "ps1",
+      "item": "kagero",
+      "titleId": "SLES01967",
+      "languages": 32,
+      "author": "AlexEn64bits (AI)",
+      "version": "1.0.0",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://alexen64bits.com/traduccion-kagero-deception-2.html"
+    },
+    {
+      "platform": "ps1",
+      "item": "tecmo-s-deception-invitation-to-darkness",
+      "titleId": "SLES00848",
+      "languages": 32,
+      "author": "AlexEn64bits (AI)",
+      "version": "1.0.0",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://alexen64bits.com/traduccion-devils-deception.html"
+    },
+    {
+      "platform": "psp",
+      "item": "shin-megami-tensei-persona-2-innocent-sin",
+      "titleId": "ULES01557",
+      "languages": 8,
+      "author": "Grimoire du Coeur",
+      "version": "1.2.1",
+      "fullText": false,
+      "baseIdExact": false,
+      "source": "https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP/releases"
+    },
+    {
+      "platform": "psp",
+      "item": "nayuta-no-kiseki",
+      "titleId": "JP disc",
+      "languages": 2,
+      "author": "dackst",
+      "version": "1.08",
+      "fullText": false,
+      "baseIdExact": false,
+      "source": "https://github.com/dackst/nayuta/releases/tag/v1.08"
+    },
+    {
+      "platform": "ps1",
+      "item": "front-mission-2",
+      "titleId": "JP rev 1.1",
+      "languages": 2,
+      "author": "Front Mission TL / Numkl",
+      "version": "2026",
+      "fullText": false,
+      "baseIdExact": false,
+      "source": "https://opticalgarbage.com/frontmission/wiki/index.php/Main/Downloads"
+    },
+    {
+      "platform": "ps1",
+      "item": "linda-cube-again",
+      "titleId": "JP disc / Rev 1",
+      "languages": 2,
+      "author": "Eight-Mansions",
+      "version": "0.95.9",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://github.com/Eight-Mansions/linda-cubed-again/releases"
+    },
+    {
+      "platform": "ps1",
+      "item": "shin-megami-tensei-ii",
+      "titleId": "JP disc Rev 1",
+      "languages": 2,
+      "author": "Roman215",
+      "version": "",
+      "fullText": false,
+      "baseIdExact": false,
+      "source": "https://github.com/Roman215/smt2-psx-translation"
+    },
+    {
+      "platform": "ps1",
+      "item": "king-s-field",
+      "titleId": "JP disc",
+      "languages": 32,
+      "author": "MoonlightRuin",
+      "version": "1.0.1",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://github.com/MoonlightRuin/Kings-Field-Spanish-Translation-Patch"
+    },
+    {
+      "platform": "ps1",
+      "item": "athena-awakening-from-the-ordinary-life",
+      "titleId": "JP disc",
+      "languages": 2,
+      "author": "Plissken / Deep_Wolf / playerrr",
+      "version": "1.0.0",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://boosty.to/plissken/posts/df859356-e3cc-4939-821c-5ad2b43cf7df"
+    },
+    {
+      "platform": "ps1",
+      "item": "clock-tower-the-first-fear",
+      "titleId": "SLPS00917",
+      "languages": 2,
+      "author": "Don't Cry Jennifer team",
+      "version": "1.1",
+      "fullText": true,
+      "baseIdExact": false,
+      "source": "https://flamzeron.wordpress.com/other-stuff/clock-tower-the-first-fear-ps1-fan-translation/"
     }
   ]
 }

@@ -11,3 +11,5 @@ Only standalone, author-approved differential patch files may be enabled for dir
 Revision 2 adds Persona 3 Portable (Kotone Team ULUS10512, source evidence https://rgdb.info/base/rus-06235), Silent Hill Origins 0.9, and Silent Hill (SLES01514) 1.1. All three are source-only pending digital edition compatibility checks; no game or patch binaries redistributed.
 
 The current data set is a small curated seed and not a comprehensive search of all translations.
+
+Revision 3 adds 23 source-only records for PSP/PS1, including a Shadow Tower alias in the PSP section because that catalog also lists the PSOne classic. All item slugs are matched to the actual catalog. The original retail disc identifiers/revisions are references only: compatibility with encrypted PSN EBOOTs was not verified. Russian additions include FF1/FF2, FFT, Sonic Rivals, Trails in the Sky and Resident Evil 2. AlexEn64bits describes their Spanish translations as AI-assisted. No binaries added, and all prior downloadable patches preserved.
